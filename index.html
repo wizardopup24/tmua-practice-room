@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TMUA practice room</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0' stop-color='%23272B33'/><stop offset='1' stop-color='%23272B33'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><rect x='14' y='24' width='36' height='16' rx='8' fill='white'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="#/home"><span class="logo-mark">A</span>TMUA <small>practice room</small></a>
+    <button class="burger" aria-label="Menu">☰</button>
+    <nav class="nav-links">
+      <a href="#/home" data-r="home">Home</a>
+      <a href="#/mock" data-r="mock">Mock exams</a>
+      <a href="#/practice" data-r="practice">Practice</a>
+      <a href="#/bank" data-r="bank">Question bank</a>
+      <a href="#/notes" data-r="notes">Notes</a>
+      <a href="#/stats" data-r="stats">Progress</a>
+      <a href="#/library" data-r="library">Library</a>
+    </nav>
+    <div class="nav-right"><span class="pill" id="bankpill">Loading questions</span><a href="#/settings" class="btn sm ghost">Settings</a></div>
+  </div>
+</header>
+<main></main>
+<footer>Questions belong to their original authors. Your progress is saved in this browser.</footer>
+<script src="bank/meta.js"></script>
+<script src="assets/notes.js"></script>
+<script src="assets/library.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

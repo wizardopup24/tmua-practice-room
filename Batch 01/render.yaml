@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: tmua-practice-room
+    runtime: static
+    staticPublishPath: .
+    headers:
+      - path: /bank/*
+        name: Cache-Control
+        value: public, max-age=604800
